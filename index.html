@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Country Explorer | Discover the World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            🌍 Country<span>Explorer</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#countries">Countries</a>
+            <a href="#footer">About</a>
+        </div>
+
+        <a href="#countries" class="nav-button">
+            Explore World →
+        </a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                ✦ EXPLORE OUR PLANET
+            </div>
+
+            <h1>
+                Discover the <span>World.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore countries, discover cultures, and check
+                real-time weather from every corner of our planet.
+            </p>
+
+            <a href="#countries" class="hero-button">
+                Start Exploring ↓
+            </a>
+
+        </div>
+
+        <div class="hero-globe">🌎</div>
+
+    </section>
+
+    <!-- COUNTRY SECTION -->
+    <main id="countries">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">WORLD DIRECTORY</p>
+                <h2>Explore Countries</h2>
+
+                <p class="section-description">
+                    Discover fascinating facts and live capital-city weather.
+                </p>
+            </div>
+
+            <div class="country-count">
+                <span id="countryCount">Loading...</span>
+                <span>Countries Found</span>
+            </div>
+
+        </div>
+
+        <!-- SEARCH AND FILTER -->
+        <div class="search-panel">
+
+            <div class="search-box">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="searchBox"
+                    placeholder="Search a country..."
+                >
+
+                <button onclick="connect()">Search</button>
+
+            </div>
+
+            <select id="regionFilter" onchange="connect()">
+                <option value="">All Regions</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+                <option value="Antarctic">Antarctic</option>
+            </select>
+
+        </div>
+
+        <div id="message"></div>
+
+        <!-- COUNTRY GRID -->
+        <div id="displayArea"></div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <div class="footer-logo">
+            🌍 Country<span>Explorer</span>
+        </div>
+
+        <p>
+            Discover the world, one country at a time.
+        </p>
+
+        <div class="footer-links">
+            <a href="https://restcountries.com/">REST Countries API</a>
+            <a href="https://open-meteo.com/">Open-Meteo Weather API</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Country Explorer | Built for educational purposes only by Tahmid.
+        </p>
+
+    </footer>
+
+    <script src="code.js"></script>
+
+</body>
+</html>
